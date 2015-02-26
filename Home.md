@@ -4,7 +4,7 @@ The win32-xpath library is a custom version of the File.expand_path method for W
 ### Motivation
 I wrote this because I noticed that the tests for File.expand_path (from my custom test suite) were rather slow. When I realized that it was because the underlying code was poor, I decided to rewrite it. I thought this code had been revamped by Luis Lavena once already, but it's not clear to me if his code was simply never integrated or if he just did a crappy job. Either way, the current source code isn't good.
 
-I also decided that it would be nice to support "~user" notation, which this library supports.
+I also decided that it would be nice to allow "~user" notation, which this library supports.
 
 ### Benefits
 This code is much faster than the MRI source code. Here are some benchmarks of 100k iterations on Windows 7 using Ruby 2.2.0 that was built with the MS Visual Studio 2013 compiler:
