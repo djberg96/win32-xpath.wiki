@@ -2,7 +2,7 @@
 The win32-xpath library is a custom version of the File.expand_path method for Windows. 
 
 ### Motivation
-I wrote this because I noticed that the tests for File.expand_path were rather slow. When I realized that it was because the underlying code was poor, I decided to rewrite it. I thought this code had been revamped by Luis Lavena once already, but it's not clear to me if his code was simply never integrated or if he just did a crappy job. Either way, the current source code isn't good.
+I wrote this because I noticed that the tests for File.expand_path (from my custom test suite) were rather slow. When I realized that it was because the underlying code was poor, I decided to rewrite it. I thought this code had been revamped by Luis Lavena once already, but it's not clear to me if his code was simply never integrated or if he just did a crappy job. Either way, the current source code isn't good.
 
 I also decided that it would be nice to support "~user" notation, which this library supports.
 
