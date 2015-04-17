@@ -29,7 +29,7 @@ This code is much faster than the MRI source code. Here are some benchmarks of 1
     expand_path('')                  0.343000   0.047000   0.390000 (  0.394709)
     expand_path('', '~')             0.671000   0.125000   0.796000 (  0.817625)
 
-As you can see, it's about 5x faster. Note that there's a pathological case in MRI when calling File.expand_path on a UNC root path. In that particular case, my code is 100x faster.
+As you can see, it's about 5x faster than MRI (and still about 2x faster than JRuby). Note that there's a pathological case in MRI when calling File.expand_path on a UNC root path. In that particular case, my code is 100x faster. 
 
 ### Caveats
 As mentioned in the README, I don't support $DATA mangling, and I don't explicitly support drive-current paths. It is extremely unlikely that you will be affected by either of these things. And no, those things don't explain the 5x performance difference.
