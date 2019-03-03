@@ -35,3 +35,7 @@ This code is still about 2x faster than JRuby, too.
 
 ### Caveats
 As mentioned in the README, I don't support $DATA mangling, and I don't explicitly support drive-current paths. It is extremely unlikely that you will be affected by either of these things. And no, those things don't explain the 5x performance difference.
+
+### Updates
+
+As of Ruby 2.5, it seems their benchmarks have improved to parity in the case of `expand_path('~')` and `expand_path('', '~')`, but this library is still roughly 5x faster in other cases. And their pathological slowdown for UNC paths still exists.
