@@ -39,3 +39,5 @@ As mentioned in the README, I don't support $DATA mangling, and I don't explicit
 ### Updates
 
 As of Ruby 2.5, it seems their benchmarks have improved to parity in the case of `expand_path('~')` and `expand_path('', '~')`, but this library is still roughly 5x faster in other cases. And their pathological slowdown for UNC paths still exists.
+
+Regarding the slowdown on UNC paths, I have reported it and it has been fixed. You can see details at https://bugs.ruby-lang.org/issues/15633.
